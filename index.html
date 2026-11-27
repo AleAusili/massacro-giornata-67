@@ -6,6 +6,8 @@
     <title>MASSACRO IN LEGA: Malen ne fa 4, Conquistador a valanga, ONU e TAR su Dinkleberg</title>
     
     <!-- Anteprima per WhatsApp e Social -->
+    <meta property="og:site_name" content="La Gazzetta dello Sport">
+    <meta property="og:url" content="https://aleausili.github.io/massacro-giornata-67/">
     <meta property="og:title" content="CLAMOROSO: Briiaaaanoo 7-2, Conquistador 6-2, ma il 4-0 di Dinkleberg finisce all'ONU!">
     <meta property="og:description" content="Malen demolisce Ti Spano, Ekkelenkamp mostra pietà. Sospetti sulla 'sostanza fortunata' di Mr Sborra e sul Belzona 1321. John Football, TAR e ONU indagano.">
     <meta property="og:image" content="https://raw.githubusercontent.com/AleAusili/massacro-giornata-67/refs/heads/main/copertina.jpg">
@@ -196,23 +198,23 @@
 
         .related-news a:hover { color: var(--gazzetta-red); }
 
-        /* --- POPUP FASTIDIOSO BELZONA (COPRE META' SCHERMO) --- */
+        /* --- POPUP GIGANTE BELZONA (75% DELLO SCHERMO) --- */
         #belzona-popup {
             position: fixed;
             bottom: 0;
             left: 0;
             width: 100%;
-            height: 52vh; /* Copre metà schermo */
+            height: 75vh; /* Copre il 75% dello schermo */
             background: linear-gradient(135deg, #002b5c 0%, #004e92 100%);
             color: white;
             z-index: 9999;
-            box-shadow: 0 -8px 25px rgba(0,0,0,0.6);
+            box-shadow: 0 -10px 35px rgba(0,0,0,0.75);
             border-top: 6px solid #ffcc00;
-            display: none; /* Controllato da JS */
+            display: none;
             flex-direction: column;
             align-items: center;
             justify-content: space-between;
-            padding: 12px 15px;
+            padding: 15px;
             box-sizing: border-box;
             animation: slideUp 0.4s ease-out;
         }
@@ -224,20 +226,21 @@
 
         .popup-header {
             width: 100%;
-            max-width: 800px;
+            max-width: 850px;
             display: flex;
             justify-content: space-between;
             align-items: center;
             border-bottom: 1px solid rgba(255,255,255,0.2);
-            padding-bottom: 8px;
+            padding-bottom: 10px;
+            gap: 10px;
         }
 
         .popup-badge {
             background-color: #ffcc00;
             color: #002b5c;
             font-weight: 900;
-            font-size: 13px;
-            padding: 4px 10px;
+            font-size: 14px;
+            padding: 6px 12px;
             border-radius: 4px;
             text-transform: uppercase;
             letter-spacing: 0.5px;
@@ -247,11 +250,14 @@
             background: rgba(255,255,255,0.15);
             color: white;
             border: 1px solid white;
-            padding: 4px 10px;
-            font-size: 13px;
+            width: 34px;
+            height: 34px;
+            font-size: 18px;
+            line-height: 1;
             cursor: pointer;
             border-radius: 4px;
             font-weight: bold;
+            flex-shrink: 0;
         }
 
         .popup-close:hover {
@@ -265,8 +271,8 @@
             align-items: center;
             justify-content: center;
             width: 100%;
-            max-height: 70%;
-            margin: 8px 0;
+            max-height: 75%;
+            margin: 10px 0;
             position: relative;
         }
 
@@ -280,9 +286,11 @@
 
         .popup-footer {
             display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
             align-items: center;
-            gap: 15px;
-            font-size: 14px;
+            gap: 12px;
+            font-size: 15px;
             text-align: center;
         }
 
@@ -290,7 +298,7 @@
             background-color: #ffcc00;
             color: #111;
             border: none;
-            padding: 8px 16px;
+            padding: 10px 18px;
             font-weight: 900;
             font-size: 14px;
             border-radius: 20px;
@@ -354,18 +362,18 @@
         <div class="related-news">
             <h3>Leggi Anche - Archivi della Marchetti League</h3>
             <ul>
-                <li><a href="https://aleausili.github.io/scandalo-nvidia-dinkleberg/?v=67">📉 CRACK NVIDIA: Jensen Huang licenziato dopo l'accordo segreto con Dinkleberg</a></li>
+                <li><a href="https://aleausili.github.io/crisi-nvidia-dinkleberg/?v=67">📉 CRACK NVIDIA: Jensen Huang licenziato dopo l'accordo segreto con Dinkleberg</a></li>
                 <li><a href="https://aleausili.github.io/scandalo-marchetti-league/?v=67">🔴 BUSTARELLE AI CONQUISTADOR: Il video-prova acquisito da John Football</a></li>
                 <li><a href="https://aleausili.github.io/aura-battle-news/?v=67">⚡ AURA BATTLE: Quando Dinkleberg perse 67 mila punti contro jabuonaserarrr</a></li>
             </ul>
         </div>
     </div>
 
-    <!-- POPUP FASTIDIOSO BELZONA -->
+    <!-- POPUP GIGANTE BELZONA -->
     <div id="belzona-popup">
         <div class="popup-header">
-            <span class="popup-badge">📢 SPOT UFFICIALE: BELZONA 1321 CERAMIC</span>
-            <button class="popup-close" onclick="chiudiPopup()">✕ Chiudi (torna tra 20s)</button>
+            <span id="belzona-product-name" class="popup-badge">📢 SPOT UFFICIALE: BELZONA 1321 CERAMIC</span>
+            <button class="popup-close" onclick="chiudiPopup()">✕</button>
         </div>
         
         <div class="popup-video-wrap">
@@ -374,7 +382,7 @@
         
         <div class="popup-footer">
             <button id="unmute-btn" class="unmute-btn" onclick="attivaAudio()">🔊 ATTIVA AUDIO TESTIMONIAL</button>
-            <span><em>"67 grammi di purezza sulle caviglie di Mutandwa!"</em></span>
+            <span><em>"67 grammi di purezza industriale garantita!"</em></span>
         </div>
     </div>
 
@@ -382,9 +390,35 @@
         const popup = document.getElementById('belzona-popup');
         const video = document.getElementById('belzona-video');
         const unmuteBtn = document.getElementById('unmute-btn');
+        const productBadge = document.getElementById('belzona-product-name');
         let timerPopup;
 
+        const prodottiBelzona = [
+            "BELZONA 1321 CERAMIC S-METAL",
+            "BELZONA 1111 SUPER METAL",
+            "BELZONA 6767 SIGILLANTE ANTI-GOL",
+            "BELZONA 2111 ELASTOMER CAVIGLIA-PRO",
+            "BELZONA 4111 MAGMA-QUARTZ (EDIZIONE MUTANDWA)",
+            "BELZONA 5811 SOSTANZA FORTUNATA GRADE",
+            "BELZONA 6700 AURA-RESTORE TURBO",
+            "BELZONA 1212 CRINGE-BLOCKER EPOSSIDICO",
+            "BELZONA 9111 DEGREASER ANTI-VAR",
+            "BELZONA 3111 MEMBRANA DIFESA VICINATO FC",
+            "BELZONA 1391T HIGH-TEMP (PER SERVER NVIDIA FUSI)",
+            "BELZONA 2211 HI-BUILD ZERO GOL SUBITI",
+            "BELZONA 67-X POLIMERO DEL TERRORE",
+            "BELZONA 1511 SUPER HT-METAL (GRADO ONU/TAR)",
+            "BELZONA 4311 MAGMA CR1 (RESISTENZA MR SBORRA)",
+            "BELZONA 5111 CERAMIC MURO DI GOMMA",
+            "BELZONA 1811 CARBIDE ANTI-MALEN",
+            "BELZONA 7111 RESINA ARTICOLO 67",
+            "BELZONA 6967 GEL SIGILLA-PANCHINA",
+            "BELZONA 9999 ULTRA-SIGMA MEWING PASTE"
+        ];
+
         function mostraPopup() {
+            const randomProduct = prodottiBelzona[Math.floor(Math.random() * prodottiBelzona.length)];
+            productBadge.textContent = "📢 SPOT UFFICIALE: " + randomProduct;
             popup.style.display = 'flex';
             video.play().catch(e => console.log("Autoplay in attesa di interazione:", e));
         }
@@ -392,7 +426,6 @@
         function chiudiPopup() {
             popup.style.display = 'none';
             video.pause();
-            // Riappare inesorabilmente dopo 20 secondi!
             clearTimeout(timerPopup);
             timerPopup = setTimeout(mostraPopup, 20000);
         }
@@ -403,7 +436,6 @@
             unmuteBtn.style.display = 'none';
         }
 
-        // Prima apparizione dopo 3 secondi dall'apertura della pagina
         window.addEventListener('load', () => {
             setTimeout(mostraPopup, 3000);
         });
