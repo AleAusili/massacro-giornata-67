@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MASSACRO IN LEGA: Malen ne fa 4, Conquistador a valanga, ONU e TAR su Dinkleberg</title>
+    
+    <!-- Anteprima per WhatsApp e Social -->
+    <meta property="og:title" content="CLAMOROSO: Briiaaaanoo 7-2, Conquistador 6-2, ma il 4-0 di Dinkleberg finisce all'ONU!">
+    <meta property="og:description" content="Malen demolisce Ti Spano, Ekkelenkamp mostra pietà. Sospetti sulla 'sostanza fortunata' di Mr Sborra e sul Belzona 1321. John Football, TAR e ONU indagano.">
+    <meta property="og:image" content="https://raw.githubusercontent.com/AleAusili/massacro-giornata-67/refs/heads/main/copertina.jpg">
+    <meta property="og:type" content="article">
+
+    <style>
+        :root {
+            --gazzetta-pink: #fad6df;
+            --gazzetta-red: #e32219;
+            --gazzetta-dark: #111111;
+            --text-main: #222222;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: var(--gazzetta-pink);
+            color: var(--text-main);
+        }
+
+        header {
+            background-color: var(--gazzetta-pink);
+            border-bottom: 5px solid var(--gazzetta-red);
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        .logo {
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 45px;
+            font-weight: bold;
+            color: var(--gazzetta-dark);
+            text-transform: uppercase;
+            letter-spacing: -2px;
+            margin: 0;
+        }
+
+        .logo span { color: var(--gazzetta-red); }
+
+        .breaking-banner {
+            background-color: var(--gazzetta-red);
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-weight: bold;
+            font-size: 16px;
+            text-transform: uppercase;
+            animation: flash 1.2s infinite;
+        }
+
+        @keyframes flash {
+            0% { background-color: var(--gazzetta-red); }
+            50% { background-color: #8b0000; }
+            100% { background-color: var(--gazzetta-red); }
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            background-color: white;
+            padding: 40px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .category {
+            color: var(--gazzetta-red);
+            font-weight: 900;
+            text-transform: uppercase;
+            font-size: 16px;
+            margin-bottom: 10px;
+            display: block;
+            letter-spacing: 1px;
+        }
+
+        h1 {
+            font-size: 42px;
+            line-height: 1.05;
+            margin: 0 0 20px 0;
+            color: var(--gazzetta-dark);
+            text-transform: uppercase;
+        }
+
+        .subtitle {
+            font-size: 22px;
+            color: #444;
+            margin-bottom: 25px;
+            font-weight: normal;
+            border-left: 4px solid var(--gazzetta-red);
+            padding-left: 15px;
+        }
+
+        .hero-image {
+            width: 100%;
+            height: 450px;
+            background-image: url('https://raw.githubusercontent.com/AleAusili/massacro-giornata-67/refs/heads/main/copertina.jpg');
+            background-size: cover;
+            background-position: center;
+            margin-bottom: 30px;
+            border: 2px solid var(--gazzetta-dark);
+        }
+
+        .content p {
+            font-size: 19px;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .content h3 {
+            font-size: 24px;
+            color: var(--gazzetta-dark);
+            text-transform: uppercase;
+            border-bottom: 2px solid var(--gazzetta-red);
+            padding-bottom: 5px;
+            margin-top: 35px;
+        }
+
+        .highlight { font-weight: bold; color: var(--gazzetta-red); }
+        
+        .box-quote {
+            background-color: #f4f4f4;
+            border-left: 5px solid var(--gazzetta-red);
+            padding: 20px;
+            margin: 30px 0;
+            font-style: italic;
+            font-size: 20px;
+        }
+
+        .meme-number {
+            font-size: 24px;
+            font-weight: 900;
+            color: var(--gazzetta-dark);
+            background-color: yellow;
+            padding: 0 5px;
+        }
+
+        .content ul {
+            list-style: none;
+            padding: 0;
+            margin: 25px 0;
+        }
+
+        .content ul li {
+            background-color: #fff5f7;
+            border-left: 5px solid var(--gazzetta-red);
+            padding: 15px 20px;
+            margin-bottom: 12px;
+            font-size: 18px;
+            line-height: 1.5;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.06);
+        }
+
+        .related-news {
+            margin-top: 50px;
+            border-top: 4px solid var(--gazzetta-dark);
+            padding-top: 20px;
+        }
+
+        .related-news h3 {
+            font-size: 24px;
+            color: var(--gazzetta-red);
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .related-news ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .related-news li {
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #ddd;
+            transition: transform 0.2s ease;
+        }
+
+        .related-news li:last-child { border-bottom: none; }
+        .related-news li:hover { transform: translateX(6px); }
+
+        .related-news a {
+            text-decoration: none;
+            color: var(--gazzetta-dark);
+            font-size: 18px;
+            font-weight: bold;
+            display: block;
+        }
+
+        .related-news a:hover { color: var(--gazzetta-red); }
+
+        /* --- POPUP FASTIDIOSO BELZONA (COPRE META' SCHERMO) --- */
+        #belzona-popup {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 52vh; /* Copre metà schermo */
+            background: linear-gradient(135deg, #002b5c 0%, #004e92 100%);
+            color: white;
+            z-index: 9999;
+            box-shadow: 0 -8px 25px rgba(0,0,0,0.6);
+            border-top: 6px solid #ffcc00;
+            display: none; /* Controllato da JS */
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 15px;
+            box-sizing: border-box;
+            animation: slideUp 0.4s ease-out;
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(100%); }
+            to { transform: translateY(0); }
+        }
+
+        .popup-header {
+            width: 100%;
+            max-width: 800px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+            padding-bottom: 8px;
+        }
+
+        .popup-badge {
+            background-color: #ffcc00;
+            color: #002b5c;
+            font-weight: 900;
+            font-size: 13px;
+            padding: 4px 10px;
+            border-radius: 4px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .popup-close {
+            background: rgba(255,255,255,0.15);
+            color: white;
+            border: 1px solid white;
+            padding: 4px 10px;
+            font-size: 13px;
+            cursor: pointer;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        .popup-close:hover {
+            background: #e32219;
+            border-color: #e32219;
+        }
+
+        .popup-video-wrap {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            max-height: 70%;
+            margin: 8px 0;
+            position: relative;
+        }
+
+        .popup-video-wrap video {
+            max-height: 100%;
+            max-width: 100%;
+            border: 3px solid #ffcc00;
+            border-radius: 6px;
+            background: black;
+        }
+
+        .popup-footer {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        .unmute-btn {
+            background-color: #ffcc00;
+            color: #111;
+            border: none;
+            padding: 8px 16px;
+            font-weight: 900;
+            font-size: 14px;
+            border-radius: 20px;
+            cursor: pointer;
+            text-transform: uppercase;
+            animation: pulse 1.2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.06); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="logo">La Gazzetta dello <span>Sport</span></h1>
+    </header>
+
+    <div class="breaking-banner">
+        🚨 ULTIM'ORA: TAR, ONU E JOHN FOOTBALL APRONO UN FASCICOLO SUL 4-0 DEL VICINATO FC 🚨
+    </div>
+
+    <div class="container">
+        <span class="category">Serie A - Cronaca di una Giornata Folle</span>
+        <h1>MALEN NE FA 4, CONQUISTADOR A VALANGA: MA IL 4-0 DI DINKLEBERG FINISCE ALL'ONU!</h1>
+        <h2 class="subtitle">Briiaaaanoo asfalta 7-2 il comunista Lollo (Ti Spano) tra la pietà di Ekkelenkamp. Mr Sborra e MariGuerri ne fanno 6 alla Chola del Cholo. Ma il Vicinato FC non prende gol nemmeno stavolta: scatta l'inchiesta internazionale.</h2>
+        
+        <div class="hero-image"></div>
+
+        <div class="content">
+            <p><span class="highlight">MILANO / GINEVRA</span> – Doveva essere una normale giornata di Fantacalcio, si è trasformata in un bollettino di guerra sportiva e in un caso diplomatico senza precedenti. Mentre sui campi veri si segnano gol a grappoli, una sola domanda riecheggia nei palazzi del potere: <strong>com'è possibile che il Vicinato FC non subisca mai gol?</strong></p>
+
+            <h3>BRIIAAAANOO SENZA PIETÀ (7-2): MALEN NE FA 4, EKKELENKAMP SCEGLIE L'UMILTÀ</h3>
+            <p>Partiamo dalla carneficina di giornata. <strong>Briiaaaanoo</strong> si abbatte come un uragano sul comunista bolognese <strong>Lollo</strong> e sulla sua malcapitata squadra, <strong>Ti Spano</strong>, chiudendo la pratica con un tennistico e umiliante <strong>7 a 2</strong>. A guidare la mattanza è uno scatenato <strong>Malen</strong>, autore di un poker irreale (4 gol) che ha costretto i tifosi emiliani a spegnere i televisori già al ventesimo del primo tempo.</p>
+            <p>Non contenti, i ragazzi di Giosh decidono di sparare sulla Croce Rossa: quando Ti Spano era già clinicamente morto, arrivano anche le firme di <strong>Ramon, Mora e Zaniolo</strong> a infierire sul cadavere tattico di Lollo. L'unico a mostrare un briciolo di umanità in questo massacro è il sommo <strong>Ekkelenkamp</strong>: secondo gli analisti, avrebbe potuto tranquillamente iniziare una sfida interna con Malen e segnare 15 gol in solitaria, ma ha scelto la via dell'umiltà e della misericordia per non cancellare definitivamente dalla geografia il nemico bolognese.</p>
+
+            <h3>MIRACOLO CONQUISTADOR (6-2): MR SBORRA E MARIGUERRI HANNO CAPITO IL GIOCO?</h3>
+            <p>Clamoroso anche ciò che è successo sull'altro campo, dove <strong>I Conquistador 09</strong> hanno sbaragliato <strong>La Chola del Cholo</strong> con un roboante <strong>6 a 2</strong>. Per la prima volta dall'inizio dell'era moderna, <strong>Mr Sborra e MariGuerri</strong> hanno azzeccato la formazione titolare. Certo, le malelingue fanno notare che con una pioggia simile di gol e assist era matematicamente impossibile sbagliare i titolari, ma l'interrogativo resta: i due manager stanno finalmente iniziando a capire come funzionano i loro giocatori, o è stato solo un glitch momentaneo dei server? Solo il tempo (e le prossime panchine di Osmajic) ci darà conferma.</p>
+
+            <h3>IL GIALLO DEL 4-0 DI DINKLEBERG: INDAGANO TAR, ONU E JOHN FOOTBALL</h3>
+            <p>Ma mentre il resto della lega si affrontava a viso aperto a suon di goleade, nell'ombra della <strong>Marchetti League</strong> si consumava l'ennesima anomalia statistica che sfida la fisica quantistica: <strong>Matteo "Dinkleberg" Marchetti</strong> vince <strong>4 a 0</strong> e, ancora una volta, <strong>non subisce nemmeno un gol</strong>.</p>
+            <p>Il dato è talmente sospetto e statisticamente impossibile da aver fatto scattare l'allarme rosso internazionale. Sul tavolo ci sono già tre inchieste parallele aperte da <strong>TAR del Lazio, Consiglio di Sicurezza dell'ONU e John Football in persona</strong>. Le ipotesi degli investigatori sulle cause di questa immunità paranormale sono agghiaccianti:</p>
+
+            <ul>
+                <li><strong>La "Sostanza Fortunata" di Mr Sborra:</strong> Diversi testimoni giurano che un misterioso incidente avvenuto in settimana tra Matteo e Mr Sborra abbia ricoperto Dinkleberg di una non meglio precisata <em>"sostanza fortunata"</em> ad alta densità energetica, creando uno scudo biologico respingente attorno alla porta del Vicinato FC.</li>
+                <li><strong>Il Complotto Belzona 1321:</strong> Secondo l'Avvocato Gianfilippo Norma, Dinkleberg avrebbe stretto un accordo di sponsorizzazione occulta con la <strong>Belzona</strong> per spalmare <strong><span class="meme-number">67</span> chili di composto epossidico Ceramic Industriale</strong> direttamente sui guantoni del proprio portiere e sulle caviglie di Mutandwa, sigillando letteralmente la propria porta con una corazza polimerica anti-gol.</li>
+                <li><strong>L'Algoritmo del Terrore:</strong> Gli ispettori dell'ONU sospettano inoltre che le punte avversarie, appena entrano nell'area di rigore del Vicinato FC, vengano colpite da frequenze subliminali che ripetono in loop il numero <span class="meme-number">67</span>, facendogli calciare sistematicamente il pallone in tribuna.</li>
+            </ul>
+
+            <div class="box-quote">
+                "Abbiamo già sequestrato le borracce, i guantoni e 67 fusti di resina Belzona nello scantinato del Vicinato FC. Se confermeremo il doping polimerico, Dinkleberg giocherà il prossimo campionato nella serie C di bocce." – Dott. John Football
+            </div>
+
+            <p>In attesa delle sentenze del TAR e dei caschi blu dell'ONU, la Marchetti League continua il suo corso tra goleade storiche e misteri industriali. Una cosa è certa: l'attacco di Briiaaaanoo fa paura, ma la porta cementata di Dinkleberg è ormai un caso da tribunale dell'Aja.</p>
+        </div>
+
+        <!-- SEZIONE ULTIME NOTIZIE -->
+        <div class="related-news">
+            <h3>Leggi Anche - Archivi della Marchetti League</h3>
+            <ul>
+                <li><a href="https://aleausili.github.io/scandalo-nvidia-dinkleberg/?v=67">📉 CRACK NVIDIA: Jensen Huang licenziato dopo l'accordo segreto con Dinkleberg</a></li>
+                <li><a href="https://aleausili.github.io/scandalo-marchetti-league/?v=67">🔴 BUSTARELLE AI CONQUISTADOR: Il video-prova acquisito da John Football</a></li>
+                <li><a href="https://aleausili.github.io/aura-battle-news/?v=67">⚡ AURA BATTLE: Quando Dinkleberg perse 67 mila punti contro jabuonaserarrr</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- POPUP FASTIDIOSO BELZONA -->
+    <div id="belzona-popup">
+        <div class="popup-header">
+            <span class="popup-badge">📢 SPOT UFFICIALE: BELZONA 1321 CERAMIC</span>
+            <button class="popup-close" onclick="chiudiPopup()">✕ Chiudi (torna tra 20s)</button>
+        </div>
+        
+        <div class="popup-video-wrap">
+            <video id="belzona-video" src="belzona.mp4" autoplay loop muted playsinline></video>
+        </div>
+        
+        <div class="popup-footer">
+            <button id="unmute-btn" class="unmute-btn" onclick="attivaAudio()">🔊 ATTIVA AUDIO TESTIMONIAL</button>
+            <span><em>"67 grammi di purezza sulle caviglie di Mutandwa!"</em></span>
+        </div>
+    </div>
+
+    <script>
+        const popup = document.getElementById('belzona-popup');
+        const video = document.getElementById('belzona-video');
+        const unmuteBtn = document.getElementById('unmute-btn');
+        let timerPopup;
+
+        function mostraPopup() {
+            popup.style.display = 'flex';
+            video.play().catch(e => console.log("Autoplay in attesa di interazione:", e));
+        }
+
+        function chiudiPopup() {
+            popup.style.display = 'none';
+            video.pause();
+            // Riappare inesorabilmente dopo 20 secondi!
+            clearTimeout(timerPopup);
+            timerPopup = setTimeout(mostraPopup, 20000);
+        }
+
+        function attivaAudio() {
+            video.muted = false;
+            video.play();
+            unmuteBtn.style.display = 'none';
+        }
+
+        // Prima apparizione dopo 3 secondi dall'apertura della pagina
+        window.addEventListener('load', () => {
+            setTimeout(mostraPopup, 3000);
+        });
+    </script>
+</body>
+</html>
